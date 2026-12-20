@@ -32,7 +32,7 @@ Illustrate the D statistic using invented counts of two discordant patterns. The
 
 ### Reproduce the companion
 
-From this folder, run:
+Reproduce the companion:-
 
 ```bash
 python3 -m venv .venv
