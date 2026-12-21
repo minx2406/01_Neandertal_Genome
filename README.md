@@ -32,7 +32,7 @@ Illustrate the D statistic using invented counts of two discordant patterns. The
 
 ### Reproduce the companion
 
-From this folder, run:
+Reproduce the companion:-
 
 ```bash
 python3 -m venv .venv
@@ -49,5 +49,5 @@ The most interesting lesson is methodological: competing evolutionary stories mu
 
 ## Publication links
 
-Add the URL of your matching Medium article after publication. Keep this as a paper-review and educational-analysis entry rather than presenting it as original scientific research.
+https://biodecoded27.medium.com/researcher-paper-002-ancient-dna-ed381a9bbc0f
 
